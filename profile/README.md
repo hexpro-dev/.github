@@ -25,7 +25,7 @@ People over profits, applied to what we charge and to what we collect. In practi
 
 ## What we are building
 
-Five apps, two browser tools and one platform. The status column uses the same wording as [apps.hex.pro](https://apps.hex.pro), which is the page that has to stay honest.
+Five apps, three browser tools and one platform. The status column uses the same wording as [apps.hex.pro](https://apps.hex.pro), which is the page that has to stay honest.
 
 ### Apps
 
@@ -70,12 +70,13 @@ Five apps, two browser tools and one platform. The status column uses the same w
 
 ### Browser tools
 
-Both run entirely in the page. Nothing is uploaded, and the source is public so that claim can be checked rather than trusted.
+All three run entirely in the page. Nothing is uploaded, and the source is public so that claim can be checked rather than trusted. Each is also published to npm.
 
 | Tool | What it does | Source |
 |:--|:--|:--|
 | **[Private Image Converter](https://apps.hex.pro/tools/private-image-converter)** | Twenty-six image formats go in and twenty come out, all of it inside the tab. | [private-image-converter](https://github.com/hexpro-dev/private-image-converter) |
-| **[Authenticator Secret Extractor](https://apps.hex.pro/tools/google-authenticator-secret-extractor)** | Reads the secret keys out of a Google Authenticator export. Also published to npm. | [google-auth-secret-retriever](https://github.com/hexpro-dev/google-auth-secret-retriever) |
+| **[Authenticator Secret Extractor](https://apps.hex.pro/tools/google-authenticator-secret-extractor)** | Reads the secret keys out of a Google Authenticator export. | [google-auth-secret-retriever](https://github.com/hexpro-dev/google-auth-secret-retriever) |
+| **[QR Code Studio](https://apps.hex.pro/tools/qr-code-generator)** | Makes QR codes that never expire, and checks each one scans before it goes to print. | [qr-code-studio](https://github.com/hexpro-dev/qr-code-studio) |
 
 ### Platform
 
@@ -169,13 +170,14 @@ The websites are TypeScript end to end and rendered on the server, because a pag
 
 ## Reading the source
 
-Three repositories are public today. Each one is the source behind a privacy claim made on the website, which is the entire reason for publishing it.
+Each repository here is the source behind a privacy claim made on the website, which is the entire reason for publishing it.
 
 | Repository | What it is |
 |:--|:--|
 | [**hex-nfc-ios**](https://github.com/hexpro-dev/hex-nfc-ios) | Hex NFC, the iPhone app on the App Store. Its chip support matrix shows which operations have been confirmed on a real tag. |
 | [**private-image-converter**](https://github.com/hexpro-dev/private-image-converter) | Image format conversion that runs entirely in the browser. |
-| [**google-auth-secret-retriever**](https://github.com/hexpro-dev/google-auth-secret-retriever) | Reads secret keys from a Google Authenticator export. Published to npm. |
+| [**google-auth-secret-retriever**](https://github.com/hexpro-dev/google-auth-secret-retriever) | Reads secret keys from a Google Authenticator export. |
+| [**qr-code-studio**](https://github.com/hexpro-dev/qr-code-studio) | A QR code generator and reader that runs entirely in the browser. |
 
 Hex NFC is source-available under the Business Source License 1.1 and converts to Apache 2.0 on 1 June 2030. Until then you can read it, build it, audit it and send fixes; what the licence holds back is shipping a commercial fork. Hex Citadel's server and client cores are MIT licensed, and those repositories stay private while what is in them is still changing.
 
