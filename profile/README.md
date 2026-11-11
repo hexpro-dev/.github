@@ -192,6 +192,9 @@ Hex NFC is source-available under the Business Source License 1.1 and converts t
 | [**citadel.hex.pro**](https://citadel.hex.pro) | Hex Citadel. |
 | [**games.hex.pro**](https://games.hex.pro) | Hex Games, and its dev blog. |
 | [**github.com/hexpro-games**](https://github.com/hexpro-games) | The games organisation. |
+| [**LinkedIn**](https://www.linkedin.com/company/hex-pro/) | The company page. |
+| [**Instagram**](https://www.instagram.com/hexprosoftware/) | The company account. |
+| [**Facebook**](https://www.facebook.com/hexprosoftware/) | The company page. |
 
 <br>
 
