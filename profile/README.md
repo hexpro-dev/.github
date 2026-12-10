@@ -41,9 +41,9 @@ Five apps, three browser tools and one platform. The status column uses the same
 <tr>
   <td width="52" align="center"><img src="https://raw.githubusercontent.com/hexpro-dev/.github/main/profile/assets/icons/sol.png" width="36" alt=""></td>
   <td><b><a href="https://apps.hex.pro/sol">Sol</a></b></td>
-  <td>The alarm clock you can't cheat. Six challenges, three layers of enforcement, and alarms owned by iOS itself through AlarmKit, so they survive Silent mode, Focus and a force-quit.</td>
+  <td>A challenge alarm clock with fourteen wake-up challenges. On iOS and iPadOS 26 and later it is built on AlarmKit, so once you allow Alarms, the system holds each alarm and it rings through Silent mode and Focus even if Sol is closed.</td>
   <td>iPhone<br>iPad</td>
-  <td><code>Coming&nbsp;soon</code></td>
+  <td><code>Launching&nbsp;imminently</code></td>
 </tr>
 <tr>
   <td width="52" align="center"><img src="https://raw.githubusercontent.com/hexpro-dev/.github/main/profile/assets/icons/kcalc-ai.png" width="36" alt=""></td>
@@ -110,7 +110,7 @@ No analytics SDK, no crash reporting, no tracking identifiers. Whatever an app d
 
 **Pay once where paying once makes sense**
 
-A subscription is honest when there are servers to run. An alarm clock has none, so Sol is free to use and its full version is a single payment, with a monthly option for anyone who would rather not pay up front. kcalc.ai runs its AI on servers, so it is a subscription, and its own paywall tells you it costs less bought from our site than through the App Store. Hex NFC is free.
+A subscription is honest when there are servers to run. An alarm clock has none, so Sol will be free to use and its full version a single payment, with a monthly option for anyone who would rather not pay up front. kcalc.ai runs its AI on servers, so it is a subscription, and its own paywall tells you it costs less bought from our site than through the App Store. Hex NFC is free.
 
 </td>
 <td valign="top">
@@ -162,7 +162,7 @@ Seven languages, not five plus machine translation. The four websites are there 
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
 </p>
 
-Apps are Swift and SwiftUI, written against current iOS rather than the oldest version we could support. Sol is built on AlarmKit so that the operating system owns the alarm rather than the app, which is why it asks for iOS 26.1. That is a real cost, and it buys the one thing an alarm clock has to get right.
+Apps are Swift and SwiftUI, written against current iOS rather than the oldest version we could support. On iOS and iPadOS 26 and later, Sol is built on Apple's AlarmKit, so once you allow Alarms, the system itself holds each alarm and rings it even if Sol is closed. On iOS and iPadOS 18, the alarm comes from the app itself, so Sol has to stay open in the background to ring reliably.
 
 The websites are TypeScript end to end and rendered on the server, because a page that loads fast on a bad connection is worth more than one that is clever. Where a site handles anything about you, its own privacy policy sets out what is kept and for how long.
 
