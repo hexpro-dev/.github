@@ -162,7 +162,7 @@ Seven languages, not five plus machine translation. The four websites are there 
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
 </p>
 
-Apps are Swift and SwiftUI, written against current iOS rather than the oldest version we could support. On iOS and iPadOS 26 and later, Sol is built on Apple's AlarmKit, so once you allow Alarms, the system itself holds each alarm and rings it even if Sol is closed. On iOS and iPadOS 18, the alarm comes from the app itself, so Sol has to stay open in the background to ring reliably.
+Apps are Swift and SwiftUI, written against current iOS rather than the oldest version we could support. On iOS and iPadOS 26 and later, Sol is built on Apple's AlarmKit, so once you allow Alarms, the system itself holds each alarm and rings it even if Sol is closed. On iOS and iPadOS 18, the alarm comes from the app itself, so Sol has to stay open in the background to ring reliably. When it isn't running, and you have allowed notifications for Sol, your alarms arrive as notifications, which make no sound in Silent mode.
 
 The websites are TypeScript end to end and rendered on the server, because a page that loads fast on a bad connection is worth more than one that is clever. Where a site handles anything about you, its own privacy policy sets out what is kept and for how long.
 
